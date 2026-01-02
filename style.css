@@ -1,0 +1,53 @@
+body{
+  background-color: #eaeaea;
+  text-align: center;
+  font-family: Monospace;
+  
+}
+.card{
+  background: #4776;
+  border-radius: 6px;
+  display: inline-block;
+  height: 470px;
+  width: 350px ;
+  margin: 60px;
+  box-shadow: 0 12px 12px rbga(0.0.0.0.1,6)0 12px 12px rbga(0.0.0.0.1,6);
+}
+img{
+  border-radius: 100px;
+  margin: 60px;
+  width: 132px;
+  height: 128px;
+}
+.nama{
+  color:#eaeaea;
+}
+.judul{
+  color: #3E6464;
+  font-size: 16px;
+}
+.desc{
+  color: #3E6464;
+  font-size: 14px;
+  margin-left: 65px;
+  margin-right: 65px;
+  margin-top: 16px;
+}
+.btn{
+  outline: none;
+  background: #BFE8E8;
+  margin-top: 10px;
+  border: none;
+  height: 25px;
+  width: 100px;
+  color: black;
+  font-size: 14px;
+  border-radius: 20px;
+}
+.btn:hover{
+  color:  #BFE8E8;
+  background-color: #3E6464;
+  transition: all 400ms linear;
+  cursor: pointer;
+  
+}
